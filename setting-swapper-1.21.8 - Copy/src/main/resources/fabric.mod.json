@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "setting-swapper",
+	"version": "${version}",
+	"name": "Setting Swapper",
+	"description": "Quickly swaps settings with one command, useful when frequently switching versions of Minecraft.",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/setting-swapper/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.hhsu.SettingSwapper"
+		],
+		"client": [
+			"com.hhsu.SettingSwapperClient"
+		],
+		"fabric-datagen": [
+			"com.hhsu.SettingSwapperDataGenerator"
+		]
+	},
+	"mixins": [
+		"setting-swapper.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
